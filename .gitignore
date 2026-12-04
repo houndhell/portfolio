@@ -1,0 +1,15 @@
+# secrets
+.env
+*.key
+*.pem
+*.ppk
+id_rsa*
+# raw captures and dumps (may contain real data)
+*.pcap
+*.pcapng
+*.dmp
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
