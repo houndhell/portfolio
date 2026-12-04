@@ -1,4 +1,4 @@
-# Nikita Zavalniuk — Cybersecurity Portfolio
+# Cybersecurity Portfolio
 
 Cybersecurity student.
 
