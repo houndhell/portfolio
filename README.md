@@ -1,6 +1,8 @@
 # Nikita Zavalniuk — Cybersecurity Portfolio
 
-Cybersecurity student in Stockholm, Sweden. Looking for an internship or junior role in cybersecurity.
+Cybersecurity student.
+
+Stockholm, Sweden
 
 **Focus:** web application security · network security · security fundamentals (ISO 27001)
 
