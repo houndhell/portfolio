@@ -1,10 +1,10 @@
-# Nikita Zavalniuk — Cybersecurity Portfolio
+# Cybersecurity Portfolio
 
 Cybersecurity student.
 
 Stockholm, Sweden
 
-**Focus:** web application security · network security · security fundamentals (ISO 27001)
+**Focus:** web application security · penetration testing · network penetration · security fundamentals (ISO 27001)
 
 **Links:** [LinkedIn](https://www.linkedin.com/in/nikita-zavalniuk-02a922247) · [GitHub](https://github.com/houndhell)
 
