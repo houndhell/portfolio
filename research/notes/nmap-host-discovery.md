@@ -9,7 +9,7 @@ Notes on the **Host Discovery** phase (identifying live hosts in a network prior
 Before scanning for open ports or running service/OS detection, the first step in a network assessment is determining which targets are online. Depending on whether the target is in the same local broadcast domain or across a routed network, Nmap relies on different probing mechanisms.
 
 ---
-! (img/arp-vs-icmp.jpeg) ! (img/host-disc.jpeg) 
+! (img/arp-vs-icmp.png) ! (img/host-disc.png) 
 ## 1. ARP (Address Resolution Protocol — Layer 2)
 
 - Resolves an IPv4 address to a physical MAC address within the same local network segment (broadcast domain).
